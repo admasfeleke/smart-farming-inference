@@ -1,0 +1,160 @@
+{
+  "version": "smart-farming-crop-specific-tflite-v1",
+  "pixel_scale": "0_1",
+  "models": [
+    {
+      "crop_id": 15,
+      "crop_name": "Tomato",
+      "model_path": "models/tomato_v1/model.tflite",
+      "labels_path": "models/tomato_v1/labels.json",
+      "manifest_path": "models/tomato_v1/manifest.json",
+      "labels": [
+        "Tomato_Bacterial_spot",
+        "Tomato_Early_blight",
+        "Tomato_Late_blight",
+        "Tomato_Leaf_Mold",
+        "Tomato_Septoria_leaf_spot",
+        "Tomato_Spider_mites_Two_spotted_spider_mite",
+        "Tomato__Target_Spot",
+        "Tomato__Tomato_YellowLeaf__Curl_Virus",
+        "Tomato__Tomato_mosaic_virus",
+        "Tomato_healthy"
+      ],
+      "input_width": 160,
+      "input_height": 160,
+      "input_scale": 1.0,
+      "input_mean": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "input_std": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "color_order": "rgb",
+      "confidence_threshold": 0.75,
+      "margin_threshold": 0.2,
+      "severity_by_label": {
+        "Tomato_Bacterial_spot": "medium",
+        "Tomato_Early_blight": "medium",
+        "Tomato_Late_blight": "high",
+        "Tomato_Leaf_Mold": "medium",
+        "Tomato_Septoria_leaf_spot": "medium",
+        "Tomato_Spider_mites_Two_spotted_spider_mite": "medium",
+        "Tomato__Target_Spot": "medium",
+        "Tomato__Tomato_YellowLeaf__Curl_Virus": "high",
+        "Tomato__Tomato_mosaic_virus": "high",
+        "Tomato_healthy": "low"
+      },
+      "model_id": "tomato-central-ethiopia-v1",
+      "model_version": "offline-tflite-v1"
+    },
+    {
+      "crop_id": 14,
+      "crop_name": "Potato",
+      "model_path": "models/potato_v1/model.tflite",
+      "labels_path": "models/potato_v1/labels.json",
+      "manifest_path": "models/potato_v1/manifest.json",
+      "labels": [
+        "Potato___Early_blight",
+        "Potato___Late_blight",
+        "Potato___healthy"
+      ],
+      "input_width": 224,
+      "input_height": 224,
+      "input_scale": 1.0,
+      "input_mean": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "input_std": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "color_order": "rgb",
+      "confidence_threshold": 0.75,
+      "margin_threshold": 0.2,
+      "severity_by_label": {
+        "Potato___Early_blight": "medium",
+        "Potato___Late_blight": "high",
+        "Potato___healthy": "low"
+      },
+      "model_id": "potato-central-ethiopia-v1",
+      "model_version": "offline-tflite-v1"
+    },
+    {
+      "crop_id": 19,
+      "crop_name": "Pepper",
+      "model_path": "models/pepper_v1/model.tflite",
+      "labels_path": "models/pepper_v1/labels.json",
+      "manifest_path": "models/pepper_v1/manifest.json",
+      "labels": [
+        "Pepper__bell___Bacterial_spot",
+        "Pepper__bell___healthy"
+      ],
+      "input_width": 224,
+      "input_height": 224,
+      "input_scale": 1.0,
+      "input_mean": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "input_std": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "color_order": "rgb",
+      "confidence_threshold": 0.75,
+      "margin_threshold": 0.2,
+      "severity_by_label": {
+        "Pepper__bell___Bacterial_spot": "medium",
+        "Pepper__bell___healthy": "low"
+      },
+      "model_id": "pepper-central-ethiopia-v1",
+      "model_version": "offline-tflite-v1"
+    },
+    {
+      "crop_id": 3,
+      "crop_name": "Maize",
+      "model_path": "models/maize_v1/model.tflite",
+      "labels_path": "models/maize_v1/labels.json",
+      "manifest_path": "models/maize_v1/manifest.json",
+      "labels": [
+        "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "Corn_(maize)___Common_rust_",
+        "Corn_(maize)___Northern_Leaf_Blight",
+        "Corn_(maize)___healthy"
+      ],
+      "input_width": 224,
+      "input_height": 224,
+      "input_scale": 1.0,
+      "input_mean": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "input_std": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "color_order": "rgb",
+      "confidence_threshold": 0.75,
+      "margin_threshold": 0.2,
+      "severity_by_label": {
+        "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": "medium",
+        "Corn_(maize)___Common_rust_": "medium",
+        "Corn_(maize)___healthy": "low",
+        "Corn_(maize)___Northern_Leaf_Blight": "high"
+      },
+      "model_id": "maize-central-ethiopia-v1",
+      "model_version": "offline-tflite-v1"
+    }
+  ]
+}

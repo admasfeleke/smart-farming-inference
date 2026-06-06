@@ -1,0 +1,54 @@
+{
+  "version": "smart-farming-efficientnet-v1",
+  "pixel_scale": "0_1",
+  "image_size": 224,
+  "models": [
+    {
+      "crop_id": 15,
+      "crop_name": "Tomato",
+      "model_path": "models/tomato_model.keras",
+      "labels": [
+        "tomato_healthy",
+        "tomato_early_blight",
+        "tomato_late_blight",
+        "tomato_leaf_mold",
+        "tomato_septoria_leaf_spot",
+        "tomato_spider_mites",
+        "tomato_target_spot",
+        "tomato_yellow_leaf_curl_virus",
+        "tomato_mosaic_virus",
+        "tomato_bacterial_spot"
+      ]
+    },
+    {
+      "crop_id": 14,
+      "crop_name": "Potato",
+      "model_path": "models/potato_model.keras",
+      "labels": [
+        "potato_healthy",
+        "potato_early_blight",
+        "potato_late_blight"
+      ]
+    },
+    {
+      "crop_id": 19,
+      "crop_name": "Pepper",
+      "model_path": "models/pepper_model.keras",
+      "labels": [
+        "pepper_healthy",
+        "pepper_bacterial_spot"
+      ]
+    },
+    {
+      "crop_id": 3,
+      "crop_name": "Maize",
+      "model_path": "models/maize_model.keras",
+      "labels": [
+        "corn_healthy",
+        "corn_common_rust",
+        "corn_gray_leaf_spot",
+        "corn_northern_leaf_blight"
+      ]
+    }
+  ]
+}
